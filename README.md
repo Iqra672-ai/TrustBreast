@@ -130,7 +130,7 @@ All other figures are produced by the notebooks listed above.
 
 If you use this code, please cite the paper (full details will be added after publication):
 
-Mushtaq I, Shahzad MU, Othman KM, Rehman HU, Yildirim Y, Gaid ASA. TrustBreast: A Clinically Complete, Explainable, and Uncertainty-Aware Ensemble Framework for Breast Cancer Diagnosis on the Wisconsin Diagnostic Dataset. Under review.
+Mushtaq I, Shahzad MU, Othman KM. TrustBreast: A Clinically Complete, Explainable, and Uncertainty-Aware Ensemble Framework for Breast Cancer Diagnosis on the Wisconsin Diagnostic Dataset. Under review.
 
 Datasets:
 - Wolberg W, Mangasarian O, Street N, Street W. Breast Cancer Wisconsin (Diagnostic) [dataset]. UCI Machine Learning Repository; 1993. https://doi.org/10.24432/C5DW2B
